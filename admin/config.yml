@@ -1,0 +1,62 @@
+# لوحة تحكم موقع iryse — Decap CMS
+# ملاحظة: base_url يُحدَّث برابط عامل OAuth بعد نشره (انظر oauth-worker/README.md)
+backend:
+  name: github
+  repo: mshatrat2919/iryse-website
+  branch: main
+  base_url: https://iryse-decap-oauth.workers.dev
+  auth_endpoint: /auth
+
+media_folder: "assets/uploads"
+public_folder: "/assets/uploads"
+
+site_url: https://iryse-website.pages.dev
+display_url: https://iryse-website.pages.dev
+
+collections:
+  - name: "site_data"
+    label: "بيانات الموقع"
+    files:
+      - name: "products_file"
+        label: "المنتجات والأسعار"
+        file: "data/products.json"
+        fields:
+          - label: "الأقسام"
+            name: "categories"
+            widget: "list"
+            summary: "{{label}} ({{id}})"
+            fields:
+              - { label: "المعرّف (بالإنجليزية)", name: "id", widget: "string" }
+              - { label: "اسم القسم", name: "label", widget: "string" }
+          - label: "المنتجات"
+            name: "products"
+            widget: "list"
+            summary: "{{name}} — {{price}}"
+            fields:
+              - { label: "اسم المنتج", name: "name", widget: "string" }
+              - label: "القسم"
+                name: "category"
+                widget: "select"
+                options:
+                  - { label: "عدسات شفافة", value: "clear" }
+                  - { label: "عدسات ملونة", value: "colored" }
+                  - { label: "أدور", value: "adore" }
+                  - { label: "ماركات أخرى", value: "others" }
+                  - { label: "محاليل", value: "solutions" }
+              - { label: "السعر (جنيه) — اتركه فارغًا لو السعر على واتساب", name: "price", widget: "number", required: false, value_type: "int" }
+              - { label: "الوحدة (مثال: زوج (عدستين) / بوكس 3 فرده)", name: "unit", widget: "string", required: false }
+              - { label: "الصورة", name: "image", widget: "image", required: false }
+              - { label: "ملاحظات / وصف", name: "notes", widget: "text", required: false }
+          - label: "ألوان Bella"
+            name: "bella"
+            widget: "list"
+            summary: "{{name}} — {{price}}"
+            fields:
+              - { label: "اسم اللون", name: "name", widget: "string" }
+              - label: "المجموعة"
+                name: "collection"
+                widget: "select"
+                options: ["Contour", "Diamond", "Elite", "Glow", "Natural", "The Secret"]
+              - { label: "السعر (جنيه)", name: "price", widget: "number", value_type: "int" }
+              - { label: "الصورة (موديل لابسة اللون فعلًا)", name: "image", widget: "image", required: false }
+              - { label: "ملاحظات", name: "notes", widget: "text", required: false }

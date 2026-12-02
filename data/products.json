@@ -1,0 +1,872 @@
+{
+  "categories": [
+    {
+      "id": "clear",
+      "label": "عدسات شفافة"
+    },
+    {
+      "id": "colored",
+      "label": "عدسات ملونة"
+    },
+    {
+      "id": "adore",
+      "label": "أدور"
+    },
+    {
+      "id": "others",
+      "label": "ماركات أخرى"
+    },
+    {
+      "id": "solutions",
+      "label": "محاليل"
+    }
+  ],
+  "products": [
+    {
+      "name": "فريش لوك مستديم تجميلي ملون زوج",
+      "category": "colored",
+      "notes": "",
+      "image": "/assets/cut/freshlook.webp"
+    },
+    {
+      "name": "فريش لوك مستديم نظر ملون زوج",
+      "category": "colored",
+      "notes": "",
+      "image": "/assets/cut/freshlook.webp"
+    },
+    {
+      "name": "ليمونوس مستديم ملون زوج",
+      "category": "colored",
+      "notes": "",
+      "image": "/assets/cut/luminous.webp"
+    },
+    {
+      "name": "فريش كون شفاف سنوي زوج",
+      "category": "clear",
+      "price": 880,
+      "unit": "زوج (عدستين)",
+      "notes": "",
+      "image": "/assets/cut/freshkon55-vial.webp"
+    },
+    {
+      "name": "بيومدكس بوكس 6 فرده امريكي شفاف",
+      "category": "clear",
+      "price": 1950,
+      "unit": "بوكس 6 فرده",
+      "notes": "",
+      "image": "/assets/cut/biomedics55-6.webp"
+    },
+    {
+      "name": "كليرفيجن شفاف شهري 3 فرده بوكس",
+      "category": "clear",
+      "price": 750,
+      "unit": "بوكس 3 فرده",
+      "notes": "",
+      "image": "/assets/cut/clearvision.webp"
+    },
+    {
+      "name": "فلكسكون شفاف سنوي زوج",
+      "category": "clear",
+      "price": 1850,
+      "unit": "زوج (عدستين)",
+      "notes": "",
+      "image": "/assets/cut/flexcon-superthin.webp"
+    },
+    {
+      "name": "فريش كون شهري بوكس 3 فرده شفاف",
+      "category": "clear",
+      "price": 760,
+      "unit": "بوكس 3 فرده",
+      "notes": "",
+      "image": "/assets/cut/freshkon58.webp"
+    },
+    {
+      "name": "ناتورال مستديم ملون زوج",
+      "category": "colored",
+      "notes": "",
+      "image": "/assets/cut/naturel.webp"
+    },
+    {
+      "name": "سلينا سنوي زوج",
+      "category": "others",
+      "notes": "",
+      "image": "/assets/cut/celena.webp"
+    },
+    {
+      "name": "ماجك كلر مستديم ملون زوج",
+      "category": "colored",
+      "notes": "",
+      "image": "/assets/cut/magiccolor.webp"
+    },
+    {
+      "name": "كلرفيجن ملون زوج برازيلي",
+      "category": "colored",
+      "notes": "",
+      "image": "/assets/cut/colorvision.webp"
+    },
+    {
+      "name": "بيومدكس شفاف زوج",
+      "category": "clear",
+      "price": 850,
+      "unit": "زوج (عدستين)",
+      "notes": "",
+      "image": "/assets/cut/biomedics55-6.webp"
+    },
+    {
+      "name": "بوش اندلومب بيورفيجن شفاف زوج",
+      "category": "clear",
+      "price": 850,
+      "unit": "زوج (عدستين)",
+      "notes": "",
+      "image": "/assets/cut/purevision2.webp"
+    },
+    {
+      "name": "جونسون اويسيز شفاف 6 فرده",
+      "category": "clear",
+      "price": 2100,
+      "unit": "6 فرده",
+      "notes": "",
+      "image": "/assets/cut/oasys-hcp.webp"
+    },
+    {
+      "name": "جونسون اكيوفيو 2 شفاف 6 فرده",
+      "category": "clear",
+      "price": 1300,
+      "unit": "6 فرده",
+      "notes": "",
+      "image": "/assets/cut/acuvue2.webp"
+    },
+    {
+      "name": "ايراوبتكس بوكس 3 فرده تنفسى شفاف",
+      "category": "clear",
+      "price": 1100,
+      "unit": "بوكس 3 فرده",
+      "notes": "",
+      "image": "/assets/cut/airoptix.webp"
+    },
+    {
+      "name": "زايس بوكس 3 فرد المانى شفاف",
+      "category": "clear",
+      "price": 1700,
+      "unit": "بوكس 3 فرد",
+      "notes": "",
+      "image": "/assets/cut/zeiss-day30.webp"
+    },
+    {
+      "name": "بيلا ملون مستديم",
+      "category": "colored",
+      "notes": "",
+      "image": "/assets/cut/bella-box.webp"
+    },
+    {
+      "name": "ترای كلر بوش اند لومب",
+      "category": "others",
+      "notes": "",
+      "image": "/assets/cut/lacelle.webp"
+    },
+    {
+      "name": "ديسيو مستديم ملون زوج",
+      "category": "colored",
+      "notes": "",
+      "image": "/assets/cut/desio.webp"
+    },
+    {
+      "name": "ليديا زوج",
+      "category": "others",
+      "notes": "",
+      "image": "/assets/cut/lydia.webp"
+    },
+    {
+      "name": "كليرفيجن ملون",
+      "category": "colored",
+      "notes": "",
+      "image": "/assets/cut/clearvision-vials.webp"
+    },
+    {
+      "name": "ادور سنوى ايطالى ملون زوج",
+      "category": "adore",
+      "notes": "",
+      "image": "/assets/cut/adore.webp"
+    },
+    {
+      "name": "دهب مستديم ملون ايطالى زوج",
+      "category": "colored",
+      "notes": "",
+      "image": "/assets/cut/dahab.webp"
+    },
+    {
+      "name": "ديسيو موقت",
+      "category": "others",
+      "notes": "",
+      "image": "/assets/cut/desio-monthly.webp"
+    },
+    {
+      "name": "دهب موقت ملون زوج",
+      "category": "colored",
+      "notes": "",
+      "image": "/assets/cut/dahab-daily.webp"
+    },
+    {
+      "name": "بيلا موقت ملون زوج",
+      "category": "colored",
+      "notes": "",
+      "image": "/assets/cut/bella-box.webp"
+    },
+    {
+      "name": "سلينا موقت",
+      "category": "others",
+      "notes": "",
+      "image": "/assets/cut/celena.webp"
+    },
+    {
+      "name": "ليمونوس موقت تجميلي ملون زوج",
+      "category": "colored",
+      "notes": "",
+      "image": "/assets/cut/luminous.webp"
+    },
+    {
+      "name": "ليمونوس شهري نظر ملون زوج",
+      "category": "colored",
+      "notes": "",
+      "image": "/assets/cut/luminous.webp"
+    },
+    {
+      "name": "ناتورال موقت بيلانو",
+      "category": "others",
+      "notes": "",
+      "image": "/assets/cut/naturel.webp"
+    },
+    {
+      "name": "ناتورال موقت ملون زوج نظر",
+      "category": "colored",
+      "notes": "",
+      "image": "/assets/cut/naturel.webp"
+    },
+    {
+      "name": "بوش اند لومب موقته شفاف زوج",
+      "category": "clear",
+      "price": 500,
+      "unit": "زوج (عدستين)",
+      "notes": "",
+      "image": "/assets/cut/soflens59.webp"
+    },
+    {
+      "name": "فريش كون شفاف شهري زوج",
+      "category": "clear",
+      "price": 550,
+      "unit": "زوج (عدستين)",
+      "notes": "",
+      "image": "/assets/cut/freshkon58.webp"
+    },
+    {
+      "name": "جونسون اكيوفيو 2 شفاف زوج",
+      "category": "clear",
+      "price": 650,
+      "unit": "زوج (عدستين)",
+      "notes": "",
+      "image": "/assets/cut/acuvue2.webp"
+    },
+    {
+      "name": "كليرفيجن شفاف سنوي",
+      "category": "clear",
+      "price": 840,
+      "notes": "",
+      "image": "/assets/cut/clearvision-vials.webp"
+    },
+    {
+      "name": "توريك بوش اند لومب زوج",
+      "category": "clear",
+      "price": 1100,
+      "unit": "زوج (عدستين)",
+      "notes": "",
+      "image": "/assets/cut/soflens-toric.webp"
+    },
+    {
+      "name": "توريك جونسون زوج",
+      "category": "clear",
+      "price": 980,
+      "unit": "زوج (عدستين)",
+      "notes": "",
+      "image": "/assets/cut/oasys-ast.webp"
+    },
+    {
+      "name": "توريك اللترا بوش اند لومب",
+      "category": "clear",
+      "price": 1550,
+      "notes": "",
+      "image": "/assets/cut/ultra-ast.webp"
+    },
+    {
+      "name": "جونسون مويست بوكس 15 جوز",
+      "category": "clear",
+      "price": 1600,
+      "unit": "بوكس 15 جوز",
+      "notes": "",
+      "image": "/assets/cut/moist-30.webp"
+    },
+    {
+      "name": "بوش اند لومب يومى بوكس 15 جوز",
+      "category": "clear",
+      "price": 1540,
+      "unit": "بوكس 15 جوز",
+      "notes": "",
+      "image": "/assets/cut/soflens-daily.webp"
+    },
+    {
+      "name": "بيومدكس يومى 15 جوز",
+      "category": "clear",
+      "price": 1900,
+      "unit": "15 جوز",
+      "notes": "",
+      "image": "/assets/cut/biomedics-1day.webp"
+    },
+    {
+      "name": "محلول رنيو 60 ملى",
+      "category": "solutions",
+      "notes": "",
+      "image": "/assets/cut/renu.webp"
+    },
+    {
+      "name": "رنيو 120 ملى",
+      "category": "solutions",
+      "notes": "",
+      "image": "/assets/cut/renu.webp"
+    },
+    {
+      "name": "رنيو 240 ملى",
+      "category": "solutions",
+      "notes": "",
+      "image": "/assets/cut/renu.webp"
+    },
+    {
+      "name": "رنيو 360 ملى",
+      "category": "solutions",
+      "notes": "",
+      "image": "/assets/cut/renu.webp"
+    },
+    {
+      "name": "محلول بيوترو 60 ملى",
+      "category": "solutions",
+      "notes": "",
+      "image": "/assets/cut/biotrue.webp"
+    },
+    {
+      "name": "بيوترو 120 ملى",
+      "category": "solutions",
+      "notes": "",
+      "image": "/assets/cut/biotrue.webp"
+    },
+    {
+      "name": "بيوترو 300 ملى",
+      "category": "solutions",
+      "notes": "",
+      "image": "/assets/cut/biotrue.webp"
+    }
+  ],
+  "bella": [
+    {
+      "name": "Bella Contour Green",
+      "price": 1950,
+      "collection": "Contour",
+      "image": "/assets/bella/b0.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Contour Grey",
+      "price": 1950,
+      "collection": "Contour",
+      "image": "/assets/bella/b1.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Contour Hazel",
+      "price": 1950,
+      "collection": "Contour",
+      "image": "/assets/bella/b2.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Contour Platinum",
+      "price": 1950,
+      "collection": "Contour",
+      "image": "/assets/bella/b3.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Diamond  Mysterious",
+      "price": 1950,
+      "collection": "Diamond",
+      "image": "/assets/bella/b4.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Diamond  OAK",
+      "price": 1950,
+      "collection": "Diamond",
+      "image": "/assets/bella/b5.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Diamond  Silver Mist",
+      "price": 1950,
+      "collection": "Diamond",
+      "image": "/assets/bella/b6.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Diamond  Wood Stone",
+      "price": 1950,
+      "collection": "Diamond",
+      "image": "/assets/bella/b7.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Diamond Agate Brown",
+      "price": 1950,
+      "collection": "Diamond",
+      "image": "/assets/bella/b8.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Diamond Allure blonde",
+      "price": 1950,
+      "collection": "Diamond",
+      "image": "/assets/bella/b9.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Diamond Almond Grey",
+      "price": 1950,
+      "collection": "Diamond",
+      "image": "/assets/bella/b10.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Diamond Brown",
+      "price": 1950,
+      "collection": "Diamond",
+      "image": "/assets/bella/b11.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Diamond Brown Shadow",
+      "price": 1950,
+      "collection": "Diamond",
+      "image": "/assets/bella/b12.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Diamond Caribbean Green",
+      "price": 1950,
+      "collection": "Diamond",
+      "image": "/assets/bella/b13.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Diamond Glitter Grey",
+      "price": 1950,
+      "collection": "Diamond",
+      "image": "/assets/bella/b14.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Diamond Grey Green",
+      "price": 1950,
+      "collection": "Diamond",
+      "image": "/assets/bella/b15.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Diamond Jade Green",
+      "price": 1950,
+      "collection": "Diamond",
+      "image": "/assets/bella/b16.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Diamond Moon Stone",
+      "price": 1950,
+      "collection": "Diamond",
+      "image": "/assets/bella/b17.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Diamond Nay",
+      "price": 1950,
+      "collection": "Diamond",
+      "image": "/assets/bella/b18.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Diamond Pasfic Blue",
+      "price": 1950,
+      "collection": "Diamond",
+      "image": "/assets/bella/b19.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Diamond Wood Leaf",
+      "price": 1950,
+      "collection": "Diamond",
+      "image": "/assets/bella/b20.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Diamonds  Breeze",
+      "price": 1950,
+      "collection": "Diamond",
+      "image": "/assets/bella/b21.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Elite Amber Grey",
+      "price": 1950,
+      "collection": "Elite",
+      "image": "/assets/bella/b22.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Elite Cinnamon Brown",
+      "price": 1950,
+      "collection": "Elite",
+      "image": "/assets/bella/b23.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Elite Cloudy Grey",
+      "price": 1950,
+      "collection": "Elite",
+      "image": "/assets/bella/b24.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Elite Emerald Green",
+      "price": 1950,
+      "collection": "Elite",
+      "image": "/assets/bella/b25.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Elite Green Olive",
+      "price": 1950,
+      "collection": "Elite",
+      "image": "/assets/bella/b26.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Elite Grey Beige",
+      "price": 1950,
+      "collection": "Elite",
+      "image": "/assets/bella/b27.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Elite Grey Olive",
+      "price": 1950,
+      "collection": "Elite",
+      "image": "/assets/bella/b28.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Elite Lavender Grey",
+      "price": 1950,
+      "collection": "Elite",
+      "image": "/assets/bella/b29.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Elite Midnight Blue",
+      "price": 1950,
+      "collection": "Elite",
+      "image": "/assets/bella/b30.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Elite Mint Grey",
+      "price": 1950,
+      "collection": "Elite",
+      "image": "/assets/bella/b31.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Elite Sandy Brown",
+      "price": 1950,
+      "collection": "Elite",
+      "image": "/assets/bella/b32.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Elite Sandy Grey",
+      "price": 1950,
+      "collection": "Elite",
+      "image": "/assets/bella/b33.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Elite Silky Gold",
+      "price": 1950,
+      "collection": "Elite",
+      "image": "/assets/bella/b34.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Elite Silky Green",
+      "price": 1950,
+      "collection": "Elite",
+      "image": "/assets/bella/b35.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Elite Silky Grey",
+      "price": 1950,
+      "collection": "Elite",
+      "image": "/assets/bella/b36.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Elite Wild Honey",
+      "price": 1950,
+      "collection": "Elite",
+      "image": "/assets/bella/b37.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Glow Grey Caramel",
+      "price": 1950,
+      "collection": "Glow",
+      "image": "/assets/bella/b38.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Glow Lime Green",
+      "price": 1950,
+      "collection": "Glow",
+      "image": "/assets/bella/b39.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Glow Navy Grey",
+      "price": 1950,
+      "collection": "Glow",
+      "image": "/assets/bella/b40.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Glow Radiant Brown",
+      "price": 1950,
+      "collection": "Glow",
+      "image": "/assets/bella/b41.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Glow Radiant Grey",
+      "price": 1950,
+      "collection": "Glow",
+      "image": "/assets/bella/b42.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Glow Radiant Hazelnut",
+      "price": 1950,
+      "collection": "Glow",
+      "image": "/assets/bella/b43.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Glow Vivd Blue",
+      "price": 1950,
+      "collection": "Glow",
+      "image": "/assets/bella/b44.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Glow husky Grey Green",
+      "price": 1950,
+      "collection": "Glow",
+      "image": "/assets/bella/b45.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Glow luminous pearl",
+      "price": 1950,
+      "collection": "Glow",
+      "image": "/assets/bella/b46.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Natural Blue",
+      "price": 1950,
+      "collection": "Natural",
+      "image": "/assets/bella/b47.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Natural Cool Blue",
+      "price": 1950,
+      "collection": "Natural",
+      "image": "/assets/bella/b48.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Natural Cool Grey",
+      "price": 1950,
+      "collection": "Natural",
+      "image": "/assets/bella/b49.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Natural Cool Hazel",
+      "price": 1950,
+      "collection": "Natural",
+      "image": "/assets/bella/b50.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Natural Green",
+      "price": 1950,
+      "collection": "Natural",
+      "image": "/assets/bella/b51.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Natural Grey",
+      "price": 1950,
+      "collection": "Natural",
+      "image": "/assets/bella/b52.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Natural Grey Blue",
+      "price": 1950,
+      "collection": "Natural",
+      "image": "/assets/bella/b53.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Natural Hazel",
+      "price": 1950,
+      "collection": "Natural",
+      "image": "/assets/bella/b54.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Natural Marengo",
+      "price": 1950,
+      "collection": "Natural",
+      "image": "/assets/bella/b55.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella Natural Viola Grey",
+      "price": 1950,
+      "collection": "Natural",
+      "image": "/assets/bella/b56.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella The Secret Almond Brown",
+      "price": 550,
+      "collection": "The Secret",
+      "image": "/assets/bella/b57.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella The Secret Ash Brown",
+      "price": 550,
+      "collection": "The Secret",
+      "image": "/assets/bella/b58.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella The Secret Bluish Grey",
+      "price": 550,
+      "collection": "The Secret",
+      "image": "/assets/bella/b59.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella The Secret Cedar",
+      "price": 550,
+      "collection": "The Secret",
+      "image": "/assets/bella/b60.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella The Secret Citrine Crystal",
+      "price": 550,
+      "collection": "The Secret",
+      "image": "/assets/bella/b61.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella The Secret Cove",
+      "price": 550,
+      "collection": "The Secret",
+      "image": "/assets/bella/b62.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella The Secret Garnet",
+      "price": 550,
+      "collection": "The Secret",
+      "image": "/assets/bella/b63.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella The Secret Hazel Beige",
+      "price": 550,
+      "collection": "The Secret",
+      "image": "/assets/bella/b64.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella The Secret Hazel Honey",
+      "price": 550,
+      "collection": "The Secret",
+      "image": "/assets/bella/b65.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella The Secret Ocean Blue",
+      "price": 550,
+      "collection": "The Secret",
+      "image": "/assets/bella/b66.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella The Secret Pine",
+      "price": 550,
+      "collection": "The Secret",
+      "image": "/assets/bella/b67.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella The Secret Platinum Grey",
+      "price": 550,
+      "collection": "The Secret",
+      "image": "/assets/bella/b68.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella The Secret Radiant Hazelnut",
+      "price": 550,
+      "collection": "The Secret",
+      "image": "/assets/bella/b69.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella The Secret Rosewood",
+      "price": 550,
+      "collection": "The Secret",
+      "image": "/assets/bella/b70.jpg",
+      "notes": ""
+    },
+    {
+      "name": "Bella The Secret Star",
+      "price": 550,
+      "collection": "The Secret",
+      "image": "/assets/bella/b71.jpg",
+      "notes": ""
+    }
+  ]
+}

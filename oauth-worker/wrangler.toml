@@ -1,0 +1,9 @@
+name = "iryse-decap-oauth"
+main = "worker.js"
+compatibility_date = "2024-11-01"
+
+# Secrets (do NOT put values here — set them in the Cloudflare dashboard
+# under Workers > iryse-decap-oauth > Settings > Variables, or via
+# `wrangler secret put GITHUB_CLIENT_ID` / `wrangler secret put GITHUB_CLIENT_SECRET`):
+#   GITHUB_CLIENT_ID
+#   GITHUB_CLIENT_SECRET
