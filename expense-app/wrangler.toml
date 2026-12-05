@@ -1,0 +1,10 @@
+name = "expense-app"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+workers_dev = true
+
+# املأ الـid بعد إنشاء الـKV namespace:
+#   wrangler kv namespace create expense-data
+[[kv_namespaces]]
+binding = "EXPENSE_KV"
+id = "REPLACE_WITH_KV_NAMESPACE_ID"
