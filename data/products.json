@@ -9,10 +9,6 @@
       "label": "عدسات ملونة"
     },
     {
-      "id": "adore",
-      "label": "أدور"
-    },
-    {
       "id": "others",
       "label": "ماركات أخرى"
     },
@@ -193,18 +189,6 @@
       "notes": "",
       "image": "/assets/cut/clearvision-colored.webp",
       "price": 820
-    },
-    {
-      "name": "ادور سنوى ايطالى ملون زوج",
-      "category": "adore",
-      "notes": "",
-      "image": "/assets/cut/adore.webp"
-    },
-    {
-      "name": "دهب مستديم ملون ايطالى زوج",
-      "category": "colored",
-      "notes": "",
-      "image": "/assets/cut/dahab.webp"
     },
     {
       "name": "ديسيو موقت",
