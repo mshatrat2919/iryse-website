@@ -26,19 +26,22 @@
       "name": "فريش لوك مستديم تجميلي ملون زوج",
       "category": "colored",
       "notes": "",
-      "image": "/assets/cut/freshlook.webp"
+      "image": "/assets/cut/freshlook.webp",
+      "price": 1250
     },
     {
       "name": "فريش لوك مستديم نظر ملون زوج",
       "category": "colored",
       "notes": "",
-      "image": "/assets/cut/freshlook.webp"
+      "image": "/assets/cut/freshlook.webp",
+      "price": 1250
     },
     {
       "name": "ليمونوس مستديم ملون زوج",
       "category": "colored",
       "notes": "",
-      "image": "/assets/cut/luminous.webp"
+      "image": "/assets/cut/luminous.webp",
+      "price": 1050
     },
     {
       "name": "فريش كون شفاف سنوي زوج",
@@ -84,25 +87,29 @@
       "name": "ناتورال مستديم ملون زوج",
       "category": "colored",
       "notes": "",
-      "image": "/assets/cut/naturel.webp"
+      "image": "/assets/cut/naturel.webp",
+      "price": 1050
     },
     {
       "name": "سلينا سنوي زوج",
       "category": "others",
       "notes": "",
-      "image": "/assets/cut/celena.webp"
+      "image": "/assets/cut/celena.webp",
+      "price": 1250
     },
     {
       "name": "ماجك كلر مستديم ملون زوج",
       "category": "colored",
       "notes": "",
-      "image": "/assets/cut/magiccolor.webp"
+      "image": "/assets/cut/magiccolor.webp",
+      "price": 820
     },
     {
       "name": "كلرفيجن ملون زوج برازيلي",
       "category": "colored",
       "notes": "",
-      "image": "/assets/cut/colorvision.webp"
+      "image": "/assets/cut/colorvision.webp",
+      "price": 2250
     },
     {
       "name": "بيومدكس شفاف زوج",
@@ -156,31 +163,36 @@
       "name": "بيلا ملون مستديم",
       "category": "colored",
       "notes": "",
-      "image": "/assets/cut/bella-box.webp"
+      "image": "/assets/cut/bella-box.webp",
+      "price": 1950
     },
     {
       "name": "ترای كلر بوش اند لومب",
       "category": "others",
       "notes": "",
-      "image": "/assets/cut/lacelle.webp"
+      "image": "/assets/cut/lacelle.webp",
+      "price": 1550
     },
     {
       "name": "ديسيو مستديم ملون زوج",
       "category": "colored",
       "notes": "",
-      "image": "/assets/cut/desio.webp"
+      "image": "/assets/cut/desio.webp",
+      "price": 1450
     },
     {
       "name": "ليديا زوج",
       "category": "others",
       "notes": "",
-      "image": "/assets/cut/lydia.webp"
+      "image": "/assets/cut/lydia.webp",
+      "price": 850
     },
     {
       "name": "كليرفيجن ملون",
       "category": "colored",
       "notes": "",
-      "image": "/assets/cut/clearvision-colored.webp"
+      "image": "/assets/cut/clearvision-colored.webp",
+      "price": 820
     },
     {
       "name": "ادور سنوى ايطالى ملون زوج",
@@ -198,49 +210,57 @@
       "name": "ديسيو موقت",
       "category": "others",
       "notes": "",
-      "image": "/assets/cut/desio-monthly.webp"
+      "image": "/assets/cut/desio-monthly.webp",
+      "price": 450
     },
     {
       "name": "دهب موقت ملون زوج",
       "category": "colored",
       "notes": "",
-      "image": "/assets/cut/dahab-daily.webp"
+      "image": "/assets/cut/dahab-daily.webp",
+      "price": 480
     },
     {
       "name": "بيلا موقت ملون زوج",
       "category": "colored",
       "notes": "",
-      "image": "/assets/cut/bella-box.webp"
+      "image": "/assets/cut/bella-box.webp",
+      "price": 450
     },
     {
       "name": "سلينا موقت",
       "category": "others",
       "notes": "",
-      "image": "/assets/cut/celena.webp"
+      "image": "/assets/cut/celena.webp",
+      "price": 380
     },
     {
       "name": "ليمونوس موقت تجميلي ملون زوج",
       "category": "colored",
       "notes": "",
-      "image": "/assets/cut/luminous.webp"
+      "image": "/assets/cut/luminous.webp",
+      "price": 450
     },
     {
       "name": "ليمونوس شهري نظر ملون زوج",
       "category": "colored",
       "notes": "",
-      "image": "/assets/cut/luminous.webp"
+      "image": "/assets/cut/luminous.webp",
+      "price": 420
     },
     {
       "name": "ناتورال موقت بيلانو",
       "category": "others",
       "notes": "",
-      "image": "/assets/cut/naturel.webp"
+      "image": "/assets/cut/naturel.webp",
+      "price": 420
     },
     {
       "name": "ناتورال موقت ملون زوج نظر",
       "category": "colored",
       "notes": "",
-      "image": "/assets/cut/naturel.webp"
+      "image": "/assets/cut/naturel.webp",
+      "price": 550
     },
     {
       "name": "بوش اند لومب موقته شفاف زوج",
@@ -324,43 +344,50 @@
       "name": "محلول رنيو 60 ملى",
       "category": "solutions",
       "notes": "",
-      "image": "/assets/cut/renu-60.webp"
+      "image": "/assets/cut/renu-60.webp",
+      "price": 230
     },
     {
       "name": "رنيو 120 ملى",
       "category": "solutions",
       "notes": "",
-      "image": "/assets/cut/renu-120.webp"
+      "image": "/assets/cut/renu-120.webp",
+      "price": 340
     },
     {
       "name": "رنيو 240 ملى",
       "category": "solutions",
       "notes": "",
-      "image": "/assets/cut/renu-240.webp"
+      "image": "/assets/cut/renu-240.webp",
+      "price": 540
     },
     {
       "name": "رنيو 360 ملى",
       "category": "solutions",
       "notes": "",
-      "image": "/assets/cut/renu.webp"
+      "image": "/assets/cut/renu.webp",
+      "price": 590
     },
     {
       "name": "محلول بيوترو 60 ملى",
       "category": "solutions",
       "notes": "",
-      "image": "/assets/cut/biotrue-60.webp"
+      "image": "/assets/cut/biotrue-60.webp",
+      "price": 250
     },
     {
       "name": "بيوترو 120 ملى",
       "category": "solutions",
       "notes": "",
-      "image": "/assets/cut/biotrue-120.webp"
+      "image": "/assets/cut/biotrue-120.webp",
+      "price": 440
     },
     {
       "name": "بيوترو 300 ملى",
       "category": "solutions",
       "notes": "",
-      "image": "/assets/cut/biotrue.webp"
+      "image": "/assets/cut/biotrue.webp",
+      "price": 750
     }
   ],
   "bella": [
